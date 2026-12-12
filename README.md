@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3691-maximum-total-subarray-value-ii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3691-maximum-total-subarray-value-ii) |
 | [3693-climbing-stairs-ii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3878-count-good-subarrays](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3878-count-good-subarrays) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3474-lexicographically-smallest-generated-string](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3474-lexicographically-smallest-generated-string) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
 | [3691-maximum-total-subarray-value-ii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3691-maximum-total-subarray-value-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Union-Find
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Heap (Priority Queue)
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3567-minimum-absolute-difference-in-sliding-submatrix](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3567-minimum-absolute-difference-in-sliding-submatrix) |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3661-maximum-walls-destroyed-by-robots) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
