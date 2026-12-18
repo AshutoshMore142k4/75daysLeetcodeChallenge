@@ -1,30 +1,59 @@
-#include <algorithm>
-#include <climits>
-#include <vector>
-using namespace std;
-
 class Solution {
 public:
-    long long minimumCost(vector<int>& nums, vector<int>& cost, int k) {
-        int n = nums.size();
-        vector<long long> P(n + 1), C(n + 1);
 
-        for (int i = 0; i < n; ++i) {
-            P[i + 1] = P[i] + nums[i];
-            C[i + 1] = C[i] + cost[i];
+typedef long long ll ;
+ int n ;
+ll memo[1001];
+
+
+
+ll solve( int l , int k , vector<ll>& prefixnums , vector<ll>&prefixcost){
+
+    // base case
+
+    if( l == n){
+        return 0;
+
+    }
+
+    if ( memo[l] != -1)
+       return memo[l];
+
+    ll best = LLONG_MAX;
+    ll costbeforestart =( l > 0)? prefixcost[l-1] : 0;
+    ll remainingcostsum = prefixcost[n-1] - costbeforestart;
+
+
+
+    for( int r = l ; r < n ; r++ ){
+        ll subarraycostsum = prefixcost[r] - costbeforestart;
+        // curr subarr 
+        // formula x + y
+
+        ll currsubarrcost = (prefixnums[r] * subarraycostsum) + (1LL * k * remainingcostsum);
+
+        best = min( best ,currsubarrcost + solve(r + 1 , k , prefixnums, prefixcost) );
+    }
+    return memo[l] =  best;
+
+
+
+}
+   ll minimumCost(vector<int>& nums, vector<int>& cost, int k) {
+         n = nums.size();
+
+        vector<ll>prefixnums(n);
+        vector<ll>prefixcost(n);
+
+        prefixnums[0] = nums[0];
+        prefixcost[0] = cost[0];
+
+        for( int i = 1; i < n ;i++){
+            prefixnums[i] = prefixnums[i -1] + nums[i];
+            prefixcost[i] = prefixcost[i -1] + cost[i];
+
         }
-
-        vector<long long> dp(n + 1, LLONG_MAX);
-        dp[0] = 0;
-
-        for (int l = 0; l < n; ++l) {
-            long long base = dp[l] + k * (C[n] - C[l]);
-            for (int r = l + 1; r <= n; ++r) {
-                long long candidate = base + P[r] * (C[r] - C[l]);
-                dp[r] = min(dp[r], candidate);
-            }
-        }
-
-        return dp[n];
+        memset( memo , -1 , sizeof(memo) );
+        return solve( 0 , k , prefixnums, prefixcost );
     }
 };
