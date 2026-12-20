@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0232-implement-queue-using-stacks) |
+| [2104-sum-of-subarray-ranges](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3878-count-good-subarrays](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3878-count-good-subarrays) |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3878-count-good-subarrays](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3878-count-good-subarrays) |
 ## Queue
 | Problem Name | Difficulty |
