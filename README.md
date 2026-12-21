@@ -424,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0141-linked-list-cycle](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0146-lru-cache) |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0206-reverse-linked-list) |
 ## Tree
 | Problem Name | Difficulty |
