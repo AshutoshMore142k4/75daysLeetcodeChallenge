@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/1189-maximum-number-of-balloons) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1844-replace-all-digits-with-characters](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2075-decode-the-slanted-ciphertext](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/2075-decode-the-slanted-ciphertext) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -355,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0396-rotate-function) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2573-find-the-string-with-lcp](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/2573-find-the-string-with-lcp) |
