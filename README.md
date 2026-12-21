@@ -429,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0206-reverse-linked-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
