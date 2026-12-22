@@ -10,3 +10,7 @@ public:
           return accumulate( cnt.begin() , cnt.end() - k , 0);  
     }
 };
+/*  for (int i = 0; i < 26 - k; i++) {
+            ans += cnt[i];
+        }
+        */
