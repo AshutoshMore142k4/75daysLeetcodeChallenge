@@ -172,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
