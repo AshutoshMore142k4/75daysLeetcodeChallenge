@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0874-walking-robot-simulation](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0874-walking-robot-simulation) |
 | [1189-maximum-number-of-balloons](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/1189-maximum-number-of-balloons) |
 | [1357-apply-discount-every-n-orders](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/0424-longest-repeating-character-replacement) |
 | [1189-maximum-number-of-balloons](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/1189-maximum-number-of-balloons) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/AshutoshMore142k4/75daysLeetcodeChallenge/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
